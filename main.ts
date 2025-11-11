@@ -1,4 +1,6 @@
-let mySprite = sprites.create(img`
+let mySprite: Sprite = null
+controller.moveSprite(mySprite)
+mySprite = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
